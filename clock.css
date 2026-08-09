@@ -1,0 +1,142 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  position: relative;
+  font-family: "work sans", sans-serif;
+  background-color: #212121;
+}
+
+h1 {
+  color: white;
+}
+
+.parent {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 400px;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background-color: #eaeaea;
+  display: flex;
+  justify-content: center;
+  border: 10px solid #414141;
+}
+
+.element {
+  position: absolute;
+}
+
+.point {
+  width: 10px;
+  aspect-ratio: 1/1;
+  background-color: black;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: 3;
+}
+
+.hours {
+  width: 7px;
+  height: 100px;
+  background-color: #212121;
+  bottom: 50%;
+  left: 50%;
+  translate: -50%;
+  z-index: 2;
+  transform-origin: bottom;
+}
+
+.minutes {
+  width: 5px;
+  height: 150px;
+  background-color: #212121;
+  bottom: 50%;
+  left: 50%;
+  translate: -50%;
+  z-index: 2;
+  transform-origin: bottom;
+}
+
+.seconds {
+  width: 2px;
+  height: 160px;
+  background-color: red;
+  bottom: 50%;
+  left: 50%;
+  translate: -50%;
+  z-index: 2;
+  transform-origin: bottom;
+  /* transition: 1s linear; */
+}
+
+.col {
+  position: absolute;
+  width: fit-content;
+  height: 95%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+}
+
+.col.two {
+  transform-origin: center;
+  transform: rotateZ(30deg);
+}
+
+.col.three {
+  transform-origin: center;
+  transform: rotateZ(60deg);
+}
+
+.col.four {
+  transform-origin: center;
+  transform: rotateZ(90deg);
+}
+
+.col.five {
+  transform-origin: center;
+  transform: rotateZ(120deg);
+}
+
+.col.six {
+  transform-origin: center;
+  transform: rotateZ(150deg);
+}
+
+.col span {
+  font-size: 35px;
+  font-weight: 600;
+  position: relative;
+}
+
+.col.two span {
+  transform-origin: center;
+  transform: rotateZ(-30deg);
+}
+
+.col.three span {
+  transform-origin: center;
+  transform: rotateZ(-60deg);
+}
+
+.col.four span {
+  transform-origin: center;
+  transform: rotateZ(-90deg);
+}
+
+.col.five span {
+  transform-origin: center;
+  transform: rotateZ(-120deg);
+}
+
+.col.six span {
+  transform-origin: center;
+  transform: rotateZ(-150deg);
+}
